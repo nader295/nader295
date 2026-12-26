@@ -1,0 +1,18 @@
+<svg width="900" height="36" viewBox="0 0 900 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D1117" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#F97316" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .bar { animation: breathe 4s ease-in-out infinite; }
+      @keyframes breathe {
+        0%, 100% { opacity: 0.35; }
+        50%      { opacity: 0.9; }
+      }
+    </style>
+  </defs>
+  <rect x="60" y="17" width="780" height="1.2" fill="url(#line)" class="bar"/>
+  <circle cx="450" cy="17.6" r="2.8" fill="#F97316" class="bar"/>
+</svg>
