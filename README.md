@@ -1,39 +1,12 @@
-<div align="center">
+## Nader
 
-# نادر · Nader
+Android developer focused on custom recovery bring-up, kernel compatibility, and low-level system tooling.
 
-**Kotlin & Android Developer — مطوّر أندرويد**
+### Projects
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&height=50&lines=Building+Android+apps+with+Kotlin;Writing+clean%2C+maintainable+code;Learning+in+public" alt="Typing SVG" />
+- **[OrangeFox-rodin](https://github.com/nader295/OrangeFox-rodin)** — Unofficial OrangeFox R12.0 (`fox_16.0`) device tree for POCO X7 Pro / Redmi Turbo 4 (`rodin`, MediaTek MT6899). Includes universal `vendor_boot` packing, AnyKernel3-style repack installer, FBE/Weaver fixes, and Goodix/FocalTech touch + haptics support.
+- **[MaxManager](https://github.com/nader295/MaxManager)** — System control plane for rooted Android (Magisk / KernelSU) with audited writes, read-back verification, per-app profiles, and thermal/battery management.
 
-<br/>
+### Stack
 
-<p dir="rtl">
-أطوّر تطبيقات أندرويد باستخدام Kotlin، وأهتم بجودة الكود وسهولة صيانته.
-أعمل على مشاريع حقيقية، وأتعلّم الجديد وأطبّقه باستمرار.
-</p>
-
-<p>
-I build Android apps with Kotlin, focusing on clean and maintainable code.
-I work on real projects and keep learning, applying what I pick up.
-</p>
-
-</div>
-
----
-
-### 🧰 Tech Stack · التقنيات
-
-<div align="center">
-
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![XML](https://img.shields.io/badge/XML-E572E0?style=for-the-badge&logo=xml&logoColor=white)
-![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Termux](https://img.shields.io/badge/Termux-0F0F0F?style=for-the-badge&logo=terminaldotsh&logoColor=white)
-
-</div>
+Kotlin · Android · C/C++ · Shell · Python · Linux · GitHub Actions
